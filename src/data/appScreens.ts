@@ -18,7 +18,7 @@ export const TECH_STACK_CARDS = [
   {
     layer: 'Firmware',
     badge: 'ESP32-C3 Arduino C++',
-    items: ['14 modular .cpp/.h subsystems', 'Arduino-ESP32 Wire @ 400 kHz', 'SparkFun MAX30105 + Maxim SpO2', 'FreeRTOS cloudSync + NVS flash'],
+    items: ['17 modular .cpp/.h subsystems', 'Arduino-ESP32 Wire @ 400 kHz', 'SparkFun MAX30105 + Maxim SpO2', 'FreeRTOS cloudSync + NVS flash'],
   },
   {
     layer: 'Companion Apps',
@@ -37,7 +37,7 @@ export const TECH_STACK_CARDS = [
   },
 ];
 
-export const GITHUB_REPO_URL = 'https://github.com/shrayhere/HealthDevice';
+export const GITHUB_REPO_URL = 'https://github.com/shrayhere/Health-Device-';
 
 export const DOWNLOAD_PACKAGES = [
   {

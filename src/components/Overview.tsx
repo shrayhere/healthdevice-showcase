@@ -8,7 +8,7 @@ const TIERS = [
     title: 'Wearable Sensor Capsule',
     accent: '#22D3EE',
     highlights: [
-      'ESP32-C3 Super Mini running 14 non-blocking C++ modules',
+      'ESP32-C3 Super Mini running 17 C++ modules',
       'MAX30102 PPG oximeter + MPU-6500 IMU + 0.96" OLED',
       '1-button FSM, RGB alarm LED & offline 50-item cloud buffer',
     ],

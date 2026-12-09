@@ -1,9 +1,9 @@
 import { useState } from 'react';
 import { Check, Copy, Layers, Sparkles } from 'lucide-react';
-import { TECH_STACK_CARDS } from '../data/appScreens';
+import { GITHUB_REPO_URL, TECH_STACK_CARDS } from '../data/appScreens';
 
-const BUILD_COMMANDS = `git clone https://github.com/shrayhere/HealthDevice.git
-cd HealthDevice/healthdeviceapp
+const BUILD_COMMANDS = `git clone ${GITHUB_REPO_URL}.git
+cd Health-Device-/healthdeviceapp
 flutter pub get
 flutter build apk --release
 flutter build windows --release`;
