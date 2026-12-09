@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-pixel: "Silkscreen", monospace;
+
+  --color-bg-deep: #09090B;
+  --color-bg-surface: #101218;
+  --color-bg-elevated: #161922;
+  --color-border-subtle: rgba(255, 255, 255, 0.08);
+  --color-accent-cyan: #22D3EE;
+  --color-accent-sky: #0284C7;
+  --color-status-red: #EF4444;
+  --color-status-green: #22C55E;
+  --color-status-amber: #F59E0B;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-deep: #09090B;
+  --bg-alt: #0D0F14;
+  --bg-surface: #12151C;
+  --bg-inset: #0B0D12;
+  --border-hairline: rgba(255, 255, 255, 0.08);
+  --accent-cyan: #22D3EE;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-deep);
+  color: #F4F4F5;
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-deep);
+  overflow-x: clip;
+}
+
+@layer base {
+  .grid > * {
+    min-width: 0;
+  }
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.025em;
+}
+
+code, pre, .font-mono {
+  font-family: var(--font-mono);
+}
+
+.font-pixel {
+  font-family: var(--font-pixel);
+}
+
+.pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* Clean hardware studio surfaces */
+.surface-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: 1rem;
+}
+
+.surface-inset {
+  background-color: var(--bg-inset);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 0.75rem;
+}
+
+.section-band {
+  background-color: var(--bg-deep);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.section-band-alt {
+  background-color: var(--bg-alt);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* Subtle studio matte backdrop without noisy grids */
+.bg-studio-radial {
+  background: radial-gradient(circle at 50% 35%, rgba(34, 211, 238, 0.07), transparent 60%);
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #09090B;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272A;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3F3F46;
+}
+
+/* KaTeX math overrides inside dark cards */
+.katex {
+  color: #E4E4E7;
+  font-size: 1.02em;
+}
+
+/* Animated SVG pulse dash */
+@keyframes pulse-flow {
+  0% {
+    stroke-dashoffset: 36;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-flow-dash {
+  stroke-dasharray: 6 6;
+  animation: pulse-flow 1.4s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-flow-dash,
+  .animate-pulse,
+  .animate-ping,
+  .animate-spin {
+    animation: none !important;
+  }
+}
